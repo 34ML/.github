@@ -1,33 +1,50 @@
-<!--- Please provide a general summary of your changes in the title above -->
-
-## Pull request type
-
-<!-- Please try to limit your pull request to one type, submit multiple pull requests if needed. -->
-
-Please check the type of change your PR introduces:
-
-- [ ] Bugfix
+## Pull Request Type
+Please select the type of change your PR introduces:
 - [ ] Feature
-- [ ] Code style update (formatting, renaming)
-- [ ] Refactoring (no functional changes, no api changes)
-- [ ] Build related changes
-- [ ] Documentation content changes
-- [ ] Other (please describe):
+- [ ] Bugfix
+- [ ] Refactor (no functional changes)
+- [ ] Performance Improvement
+- [ ] Documentation Update
+- [ ] Test Update
+- [ ] Other (please specify)
 
-## What is the current behavior?
+---
 
-<!-- Please describe the current behavior that you are modifying, or link to a relevant issue. -->
+## Description
+Clearly describe what this PR does and why it’s needed.  
+> Example: “Added refresh token API to handle token expiry and re-authentication.”
 
-Issue Number: N/A
+---
 
-## What is the new behavior?
+## Linked Task
+_Link to the related task on Notion._
 
-<!-- Please describe the behavior or changes that are being added by this PR. -->
+---
 
--
--
--
+## Current Behavior
+Describe the current behavior before this PR.  
+> Example: “Customer tokens never expire.”
 
-## Other information
+---
 
-<!-- Any other information that is important to this PR such as screenshots of how the component looks before and after the change. -->
+## New Behavior
+Describe what’s new or changed.  
+> Example:  
+> - Added token expiry (10 days)  
+> - Added refresh token endpoint  
+> - Invalid refresh token now returns 401
+
+---
+
+## Checklist
+- [ ] Tested locally and working as expected  
+- [ ] Lint / Tests passed  
+- [ ] No console logs or commented code  
+- [ ] Documentation / Config updated (if needed)  
+- [ ] Reviewed self before submitting  
+- [ ] Ready for review  
+
+---
+
+## Review Notes (optional)
+_Add any special instructions for reviewers (e.g., files to focus on, known issues, or dependencies)._
